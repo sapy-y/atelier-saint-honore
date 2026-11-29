@@ -26,6 +26,7 @@ df["tranche_anciennete"] = pd.cut(df["anciennete_mois"], [0, 12, 24, 48, 200], r
 print("Selon l'ancienneté :")
 print(df.groupby("tranche_anciennete", observed=True)["rapport_prochain"].agg(["count", "median"]).round(3))
 
+
 df["tranche_achats"] = pd.cut(df["nb_achats_12m"], [0, 3, 5, 9, 100], right=False)
 print("Selon le nombre d'achats :")
 print(df.groupby("tranche_achats", observed=True)["rapport_prochain"].agg(["count", "median"]).round(3))
@@ -34,6 +35,7 @@ print("Selon la carte de fidélité :")
 print(df.groupby("carte_fidelite")["rapport_prochain"].agg(["count", "median"]).round(3))
 print("Selon la ville de la boutique :")
 print(df.groupby("ville")["rapport_prochain"].agg(["count", "median"]).round(3))
+
 
 # Régression : les catégories deviennent des colonnes 0/1.
 # Références : canal "boutique" et carte "aucune" (les 21 cartes "Inconnue" sont avec "aucune").
@@ -55,3 +57,6 @@ modele.fit(X, y)
 resultat = pd.DataFrame({"colonne": colonnes_x, "coefficient": modele.coef_})
 print(resultat.round(3))
 print("R2 :", round(modele.score(X, y), 3))
+print("Part de clients dont le panier recule, selon la carte :")
+print(df.groupby("carte_fidelite")["recule"].mean().round(3))
+
