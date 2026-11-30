@@ -92,7 +92,7 @@ Pour former les groupes, j'ai pris le panier moyen, le nombre d'achats sur 12 mo
 
 Pour choisir le nombre de groupes, j'ai regardé la méthode du coude (k de 1 à 7) et la silhouette (k de 2 à 6) : voir `q7_choix_k.png`. La silhouette est la meilleure pour k = 2 (0,46), mais ces deux groupes séparent seulement 99 gros clients du reste, ce qui ne suffit pas pour décider de plusieurs traitements. De k = 3 à k = 6, la silhouette reste autour de 0,30 et le coude se plie vers 3-4, donc les deux méthodes ne tranchent pas. J'ai choisi k = 5 parce que c'est à partir de là que les gros clients se séparent en deux profils qui ne se traitent pas de la même façon. Je n'ai pas pris 3 juste parce qu'il y a 3 cartes.
 
-J'ai aussi refait les groupes sans les 152 clients atypiques de Q9. Les deux groupes de gros clients disparaissent presque entièrement (91 de leurs 97 clients sont atypiques) et la silhouette baisse à 0,20. Je garde donc tous les clients : les enlever reviendrait à enlever ceux qui font plus de 60 % du chiffre d'affaires.
+J'ai aussi refait les groupes sans les 152 clients atypiques repérés avec un filtre large pour tester l'effet de leur présence sur la segmentation. Les deux groupes de gros clients disparaissent presque entièrement (91 de leurs 97 clients sont concernés) et la silhouette baisse à 0,20. Je garde donc tous les clients pour la segmentation : les retirer reviendrait à exclure une part importante du chiffre d'affaires. Ce filtre large est différent des règles plus ciblées utilisées en Q9, qui identifient 56 clients à vérifier commercialement.
 
 Les 5 groupes (sur 700 clients) :
 
@@ -130,4 +130,44 @@ Les anciens réguliers ont une valeur moyenne : une invitation à la collection 
 
 ## Q9 : Achats atypiques
 
-## Synthèse
+L'objectif est de repérer les clients dont le comportement d'achat mérite une vérification, sans considérer automatiquement qu'ils ont commis une fraude.
+
+J'ai retenu deux types de situations :
+- Retours inhabituels : au moins 3 retours, ou plus de retours que d'achats sur les 12 derniers mois.
+- Volumes d'achat très élevés : montant cumulé supérieur ou égal au 95e percentile (63 505,75 €), associé à un panier moyen ou à un nombre d'achats également très élevé. Les seuils du 95e percentile sont de 7 414,05 € pour le panier moyen et de 10 achats.
+Ces règles permettent d'identifier :
+- 25 clients présentant des retours inhabituels ;
+- 34 clients présentant des volumes d'achat très élevés ;
+- 3 clients présents dans les deux catégories.
+Au total, 56 clients différents sont à vérifier. Ils représentent 8 % de la clientèle étudiée, mais environ 3,31 millions d'euros de chiffre d'affaires historique, soit 37,33 % du total.
+
+Conclusion et recommandation : ces clients ne doivent pas être considérés comme suspects automatiquement. Il faut vérifier leurs dossiers, notamment la cohérence des achats et des retours, avant de décider d'une relance commerciale. Cette vérification est prioritaire car les montants concernés sont importants.
+
+### Synthèse : feuille de route commerciale
+
+Les analyses permettent de répartir les 700 clients en sept actions commerciales. Les clients à vérifier en Q9 sont traités en priorité, puis viennent les clients à rappeler dans le cadre de Q6. Les autres sont orientés selon leur groupe de segmentation Q7.
+
+| Action commerciale | Clients | CA historique | Part du CA |
+|---|---:|---:|---:|
+| Vérification Q9 | 56 | 3 312 048 € | 37,33 % |
+| Rappel Q6 | 28 | 61 873 € | 0,70 % |
+| Fidélisation premium | 32 | 1 544 024 € | 17,40 % |
+| Fidélisation sélective | 16 | 744 955 € | 8,40 % |
+| Invitation et réactivation | 233 | 1 174 046 € | 13,23 % |
+| Accompagnement SAV | 161 | 938 467 € | 10,58 % |
+| Fidélisation douce | 174 | 1 096 881 € | 12,36 % |
+| **Total** | **700** | **8 872 294 €** | **100 %** |
+
+**Les priorités commerciales sont les suivantes :**
+
+- **Vérifier les 56 clients Q9** avant toute relance, car ils représentent 37,33 % du chiffre d'affaires historique.
+- **Rappeler les 28 clients Q6** retenus après exclusion du client également signalé en Q9.
+- **Fidéliser en priorité les 32 clients premium**, qui représentent 17,40 % du chiffre d'affaires.
+- **Proposer une fidélisation sélective aux 16 gros acheteurs ayant de nombreux retours**, uniquement après vérification de leur situation.
+- **Inviter ou réactiver les 233 clients du groupe concerné**, en privilégiant une démarche adaptée à leur historique.
+- **Accompagner les 161 clients ayant davantage de demandes SAV**, afin d'améliorer leur expérience.
+- **Maintenir un lien léger avec les 174 anciens clients réguliers**, par des invitations ou communications ponctuelles.
+
+**Conclusion générale :** la segmentation permet de ne pas appliquer la même stratégie à tous les clients. La marque doit protéger ses clients les plus rentables, vérifier les comportements atypiques avant de relancer, et adapter ses actions aux besoins de chaque groupe.
+
+Les chiffres d'affaires présentés sont des montants historiques observés sur la période étudiée : ils ne représentent ni des pertes certaines ni des revenus futurs garantis.
