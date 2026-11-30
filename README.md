@@ -103,8 +103,28 @@ Code : `q3_q4.py`, qui demande aussi scikit-learn et matplotlib (`pip install sc
 Pourquoi 25 % : dans le bas du fichier, on passe d'un quart de clients au suivant avec 350 à 470 € de plus, soit à peu près un quart du montant. Avec une erreur plus grande, on ne sait plus dans quel quart se trouve vraiment le client.
 
 ## Q5 : Repérer les départs
+**Ce que nous avons compris :** repérer avant six mois les clients qui risquent de ne pas revenir, pour qu'un vendeur puisse les appeler.
+
+**Méthode :** KNN, car la réponse est oui/non et connue sur le passé. La régression linéaire prédit un nombre ; k-means forme des groupes sans utiliser la réponse. Colonnes choisies par exploration : ancienneté, nombre d'achats, panier moyen, part de retours. Le futur achat et les colonnes qui en dépendent sont exclus. En Q2, le montant cumulé donne le plus grand écart de taux de retour entre tranches (29 points) ; nous gardons à sa place ses deux composantes, achats et panier, pour éviter de répéter l'information.
+
+**Vérifications :** découpage 70/30 avec la même part de départs, mise à l'échelle apprise sur l'entraînement, k = 39 choisi par validation croisée.
+
+**Résultats (test, 210 clients, 124 partis) :** 106 départs repérés, 18 ratés, 71 fausses alertes (précision 59,9 %, rappel 85,5 %). L'exactitude est de 57,6 %, contre 59,0 % en disant « parti » pour tous.
+
+**Conclusion :** au seuil 0,5, on ne peut pas se fier au oui/non du modèle. Le score sert seulement à classer les clients par priorité.
+
 
 ## Q6 : 40 appels par boutique et par mois
+**Critère :** préférer la précision, quitte à rater des départs.
+
+**Résultats (test) :** avec 15 % des clients appelés (40 sur environ 267 par boutique), 26 des 32 appelés sont partis (81,2 %), contre 59,0 % attendus au hasard, soit environ 7 vrais départs de plus. Le seuil 0,6 a été retenu d'après l'entraînement.
+
+**Recommandation :** dans chaque boutique, appeler les clients dont le score est d'au moins 0,6, du plus risqué au moins risqué, 40 au maximum. Tester cette règle sur une période, avec un groupe non appelé, pour mesurer l'effet réel des appels.
+
+**Ce que ça rapporte :** plus d'appels dirigés vers des clients qui partent. La valeur en euros affichée par le script est une valeur en jeu (un panier moyen par départ contacté), pas un gain assuré.
+
+**Limites :** seulement 32 appels sur le test, donc le chiffre de 81,2 % est incertain. La liste du script porte sur les clients du test. On ne sait pas si un appel fait revenir un client.
+
 
 ## Q7 : Combien de types de clients ?
 
