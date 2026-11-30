@@ -185,31 +185,33 @@ Au total, 56 clients différents sont à vérifier. Ils représentent 8 % de la 
 
 Conclusion et recommandation : ces clients ne doivent pas être considérés comme suspects automatiquement. Il faut vérifier leurs dossiers, notamment la cohérence des achats et des retours, avant de décider d'une relance commerciale. Cette vérification est prioritaire car les montants concernés sont importants.
 
-### Synthèse : feuille de route commerciale
+## Synthèse : feuille de route commerciale
 
-Les analyses permettent de répartir les 700 clients en sept actions commerciales. Les clients à vérifier en Q9 sont traités en priorité, puis viennent les clients à rappeler dans le cadre de Q6. Les autres sont orientés selon leur groupe de segmentation Q7.
+Les analyses permettent de répartir les 700 clients en six actions commerciales. Les clients dont le dossier est à vérifier sont traités en priorité, puis viennent ceux qu'un vendeur doit rappeler avant qu'ils ne partent. Les autres reçoivent le traitement choisi pour leur groupe.
 
-| Action commerciale | Clients | CA historique | Part du CA |
-|---|---:|---:|---:|
-| Vérification Q9 | 56 | 3 312 048 € | 37,33 % |
-| Rappel Q6 | 28 | 61 873 € | 0,70 % |
-| Fidélisation premium | 32 | 1 544 024 € | 17,40 % |
-| Fidélisation sélective | 16 | 744 955 € | 8,40 % |
-| Invitation et réactivation | 233 | 1 174 046 € | 13,23 % |
-| Accompagnement SAV | 161 | 938 467 € | 10,58 % |
-| Fidélisation douce | 174 | 1 096 881 € | 12,36 % |
-| **Total** | **700** | **8 872 294 €** | **100 %** |
+| Action commerciale | Pour qui | Clients | CA sur 12 mois | Part du CA | CA extrapolé (6 400 clients) |
+|---|---|---:|---:|---:|---:|
+| Vérification du dossier | les clients aux volumes ou retours inhabituels | 56 | 3 312 048 € | 37,33 % | 30,3 M€ |
+| Rappel par un vendeur | les clients les plus à risque de chaque boutique | 104 | 381 791 € | 4,30 % | 3,5 M€ |
+| Avant-première | les gros clients fidèles | 32 | 1 544 024 € | 17,40 % | 14,1 M€ |
+| Invitation | les anciens réguliers | 173 | 1 094 588 € | 12,34 % | 10,0 M€ |
+| Relance | les gros acheteurs à retours sans dossier à vérifier | 16 | 744 955 € | 8,40 % | 6,8 M€ |
+| Rien | les clients récents qui ne sont pas appelés | 319 | 1 794 888 € | 20,23 % | 16,4 M€ |
+| **Total** | | **700** | **8 872 294 €** | **100 %** | **81,1 M€** |
 
 **Les priorités commerciales sont les suivantes :**
 
-- **Vérifier les 56 clients Q9** avant toute relance, car ils représentent 37,33 % du chiffre d'affaires historique.
-- **Rappeler les 28 clients Q6** retenus après exclusion du client également signalé en Q9.
-- **Fidéliser en priorité les 32 clients premium**, qui représentent 17,40 % du chiffre d'affaires.
-- **Proposer une fidélisation sélective aux 16 gros acheteurs ayant de nombreux retours**, uniquement après vérification de leur situation.
-- **Inviter ou réactiver les 233 clients du groupe concerné**, en privilégiant une démarche adaptée à leur historique.
-- **Accompagner les 161 clients ayant davantage de demandes SAV**, afin d'améliorer leur expérience.
-- **Maintenir un lien léger avec les 174 anciens clients réguliers**, par des invitations ou communications ponctuelles.
+- **Vérifier les 56 clients aux achats atypiques** avant toute relance, car ils représentent 37,33 % du chiffre d'affaires historique. On y trouve surtout de gros clients : 25 gros clients fidèles et 24 gros acheteurs à retours. Ceux dont le dossier est en règle rejoignent ensuite l'action de leur groupe, l'avant-première pour les premiers et la relance pour les seconds.
+- **Rappeler 104 clients qui risquent de partir** : dans chaque boutique, les plus menacés d'abord, dans la limite des 40 appels par mois (cela fait 3 à 6 clients par boutique dans le fichier). Ce sont presque tous des clients récents (102 sur 104). Dans le fichier, 72 % d'entre eux ne sont effectivement pas revenus, contre 59 % pour l'ensemble des clients : la liste vise nettement mieux que le hasard. La règle d'appel avait d'abord été évaluée sur 210 clients mis de côté (32 appels) ; ici, elle est appliquée aux 700 clients.
+- **Inviter à l'avant-première les 32 gros clients fidèles**, qui représentent 17,40 % du chiffre d'affaires. Leur prochain achat est estimé à 116 000 € au total, et cette estimation est fiable pour chacun d'eux.
+- **Inviter à la collection les 173 anciens réguliers** (12,34 % du chiffre d'affaires). Leur prochain achat est estimé à 259 000 € au total, mais le chiffre n'est fiable que pour 74 d'entre eux : sous 1 550 € de montant prédit, l'estimation se trompe trop pour décider sur ce seul chiffre. C'est donc leur groupe qui justifie l'invitation, et on peut commencer par ces 74.
+- **Relancer les 16 gros acheteurs à retours qui n'ont pas de dossier à vérifier** (8,40 % du chiffre d'affaires). Les 24 autres attendent la fin de la vérification.
+- **Laisser tranquilles les 319 autres clients récents.** Ensemble, ils pèsent 20,23 % du chiffre d'affaires et ils partent souvent (64 %), mais chacun rapporte moins que le client médian du fichier (4 893 € contre 5 309 €), d'où le choix de ne rien leur proposer de particulier. Les plus menacés d'entre eux sont déjà dans la liste d'appels.
+
+**Ce qui est en jeu.** Les invitations, avant-première comprise, concernent 205 clients dont le prochain achat est estimé à environ 376 000 € dans le fichier, soit de l'ordre de 3,4 M€ sur les 6 400 clients. Les appels portent sur 382 000 € de chiffre d'affaires annuel, mais personne ne sait encore combien de clients un appel fait revenir : c'est pourquoi nous proposons de tester la règle avec un groupe de clients non appelés. Quant à la vérification, elle porte sur plus d'un tiers du chiffre d'affaires : c'est l'action où une erreur coûterait le plus cher.
 
 **Conclusion générale :** la segmentation permet de ne pas appliquer la même stratégie à tous les clients. La marque doit protéger ses clients les plus rentables, vérifier les comportements atypiques avant de relancer, et adapter ses actions aux besoins de chaque groupe.
 
-Les chiffres d'affaires présentés sont des montants historiques observés sur la période étudiée : ils ne représentent ni des pertes certaines ni des revenus futurs garantis.
+Deux décisions de fond vont avec cette feuille de route. D'abord, ne plus juger un client sur son seul montant cumulé. Ensuite, refaire les niveaux de la carte de fidélité à partir des cinq types de clients que nous avons identifiés : la carte or est le seul groupe où le panier ne recule pas, mais elle est aujourd'hui distribuée sans lien avec la valeur réelle des clients.
+
+Les chiffres d'affaires présentés sont des montants historiques observés sur la période étudiée : ils ne représentent ni des pertes certaines ni des revenus futurs garantis. Les montants extrapolés supposent que les 700 clients du fichier ressemblent aux 6 400 : ce sont des ordres de grandeur.
