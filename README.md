@@ -15,17 +15,17 @@ Les autres fichiers de code seront ajoutés par les branches suivantes.
 
 Voir les commentaires de `preparation.py` : une phrase par décision de nettoyage.
 
-**H1 – Les directeurs de boutique pensent que la baisse est liée aux touristes.**
+**H1 : Les directeurs de boutique pensent que la baisse est liée aux touristes.**
 Selon les directeurs de boutique, la baisse du panier vient principalement des touristes, c'est-à-dire des clients qui habitent dans un autre pays que celui où se trouve la boutique.
 Leur explication est assez simple : les touristes viennent souvent faire des achats ponctuels, par exemple pour acheter des cadeaux, et ne reviennent pas forcément pour effectuer d'autres achats.
-Pour vérifier cette idée, je vais comparer le rapport_prochain des touristes avec celui des clients locaux. Je regarderai ensuite si les résultats changent selon le canal d'achat.
+Pour vérifier cette idée, nous allons comparer le rapport_prochain des touristes avec celui des clients locaux. Nous regarderons ensuite si les résultats changent selon le canal d'achat.
 
-**H2 – L'équipe digitale pense que la baisse vient des achats en ligne.**
+**H2 : L'équipe digitale pense que la baisse vient des achats en ligne.**
 Pour l'équipe digitale, ce sont surtout les achats sur Internet qui expliquent la baisse du panier.
 L'idée est que les clients qui achètent en ligne ont tendance à faire des achats plus rapides et parfois moins importants que ceux qui se rendent directement en boutique, où ils peuvent bénéficier des conseils des vendeurs.
-Pour vérifier cette hypothèse, je vais comparer le rapport_prochain des clients qui achètent en boutique, en ligne ou sur les deux canaux. Je regarderai également si le fait d'être touriste ou local peut avoir une influence sur les résultats.
+Pour vérifier cette hypothèse, nous allons comparer le rapport_prochain des clients qui achètent en boutique, en ligne ou sur les deux canaux. Nous regarderons également si le fait d'être touriste ou local peut avoir une influence sur les résultats.
 **Méthode.** 
-J'ai comparé la médiane du rapport_prochain (prochain achat divisé par le panier habituel) entre les groupes, car 77 % des clients sont sous 1 et le simple « recule oui/non » les distingue peu. J'ai vérifié la taille des groupes : 151 locaux et 549 touristes, 404 clients en boutique, 157 en ligne et 139 en mixte.
+Nous avons comparé la médiane du rapport_prochain (prochain achat divisé par le panier habituel) entre les groupes, car 77 % des clients sont sous 1 et le simple « recule oui/non » les distingue peu. Nous avons vérifié la taille des groupes : 151 locaux et 549 touristes, 404 clients en boutique, 157 en ligne et 139 en mixte.
 
 **Qui a raison ?**
  Aucun des deux. Les touristes (médiane 0,767) et les locaux (0,776) se comportent presque pareil, et les canaux aussi : boutique 0,771, en ligne 0,762, mixte 0,767.
@@ -34,12 +34,12 @@ J'ai comparé la médiane du rapport_prochain (prochain achat divisé par le pan
 Chez 538 clients sur 700 (77 %). Le seul groupe qui ne recule pas est celui de la carte or : 38 clients sur 101 reculent (37,6 %), contre 500 sur 599 (83,5 %) sans carte or.
 
 **Où agir en priorité ?** 
-Pas sur les touristes ni sur le web. Je penses qu'on devrait se tourner sur ce que fait le programme de la carte or pour les 599 autres clients. C'est une piste à tester : on voit un lien avec la carte, pas une cause.
+Pas sur les touristes ni sur le web. Nous pensons qu'il faudrait se tourner vers ce que fait le programme de la carte or pour les 599 autres clients. C'est une piste à tester : on voit un lien avec la carte, pas une cause.
 
 ## Q2 : Le montant cumulé est-il un bon indicateur ?
 
 **Méthode.** 
-Le sujet ne dit pas ce qu'est un bon client. Pour moi, c'est un client qui revient dans les 6 mois. J'ai comparé le montant des clients revenus et non revenus, puis j'ai coupé les clients en 4 groupes de 175 selon leur montant, pour voir si le taux de retour monte avec le montant. J'ai refait la même chose avec le nombre d'achats, le panier moyen et l'ancienneté.
+Le sujet ne dit pas ce qu'est un bon client. Pour nous, c'est un client qui revient dans les 6 mois. Nous avons comparé le montant des clients revenus et non revenus, puis nous avons coupé les clients en 4 groupes de 175 selon leur montant, pour voir si le taux de retour monte avec le montant. Nous avons refait la même chose avec le nombre d'achats, le panier moyen et l'ancienneté.
 
 **Ce que mesure le montant.**
  Le montant, c'est le nombre d'achats multiplié par le panier moyen : il mélange donc deux informations. Les clients qui reviennent ont un montant plus élevé (médiane de 6 297 € contre 4 601 €). Le taux de retour passe de 26 % dans le groupe au montant le plus bas à 55 % dans le groupe au montant le plus haut.
@@ -48,14 +48,14 @@ Le sujet ne dit pas ce qu'est un bon client. Pour moi, c'est un client qui revie
 Dans les deux groupes extrêmes (350 clients), 124 sont mal classés, soit 35 % : 78 clients à gros montant ne sont pas revenus, et 46 clients à petit montant sont revenus. Au hasard, il y en aurait 175. Le montant fait donc mieux que le hasard, mais il se trompe encore une fois sur trois.
 
 **Que recommander ?** 
-Aucune autre colonne ne fait mieux : l'écart de taux de retour entre le groupe le plus haut et le plus bas est de 0,29 pour le montant, contre 0,23 pour le nombre d'achats, 0,21 pour le panier et 0,17 pour l'ancienneté. Je recommande de garder le montant comme repère, mais de ne pas décider avec lui seul, et d'utiliser plusieurs colonnes ensemble pour repérer les départs (Q5).
+Aucune autre colonne ne fait mieux : l'écart de taux de retour entre le groupe le plus haut et le plus bas est de 0,29 pour le montant, contre 0,23 pour le nombre d'achats, 0,21 pour le panier et 0,17 pour l'ancienneté. Nous recommandons de garder le montant comme repère, mais de ne pas décider avec lui seul, et d'utiliser plusieurs colonnes ensemble pour repérer les départs (Q5).
 ## Q3 : Montant du prochain achat
 
 Code : `q3_q4.py`, qui demande aussi scikit-learn et matplotlib (`pip install scikit-learn matplotlib`).
 
-**La question.** Pour préparer les invitations à la collection, on veut estimer ce que chaque client dépensera à son prochain achat. On prédit un montant : c'est une régression.
+Pour préparer les invitations à la collection, on veut estimer ce que chaque client dépensera à son prochain achat. On prédit un montant : c'est une régression.
 
-**La méthode.** Une régression linéaire à plusieurs variables, comparée à un kNN, sur le même découpage : 490 clients pour apprendre, 210 mis de côté pour juger. Les deux modèles partent de ce qu'on sait d'un client avant de l'inviter : panier moyen, nombre d'achats, ancienneté, retours, demandes SAV, carte, canal et touriste. Le montant cumulé est laissé de côté, car il répète achats et panier (Q2). Pour le kNN, le nombre de voisins est choisi par validation croisée sur les clients d'apprentissage (k = 7).
+Une régression linéaire à plusieurs variables, comparée à un kNN, sur le même découpage : 490 clients pour apprendre, 210 mis de côté pour juger. Les deux modèles partent de ce qu'on sait d'un client avant de l'inviter : panier moyen, nombre d'achats, ancienneté, retours, demandes SAV, carte, canal et touriste. Le montant cumulé est laissé de côté, car il répète achats et panier (Q2). Pour le kNN, le nombre de voisins est choisi par validation croisée sur les clients d'apprentissage (k = 7).
 
 **Ce qu'on a vérifié.**
 - Les deux références sont largement battues. Donner la moyenne à tout le monde, c'est 1 106 € d'erreur typique. Supposer que le prochain achat vaudra le panier moyen fait encore pire (1 141 €), parce que le prochain achat est presque toujours plus bas que le panier habituel (Q1).
@@ -73,9 +73,9 @@ Code : `q3_q4.py`, qui demande aussi scikit-learn et matplotlib (`pip install sc
 
 ## Q4 : Sur quels profils l'estimation est-elle fiable ?
 
-**La question.** Savoir sur quels clients le montant prédit est fiable et sur lesquels il se trompe, pour ne pas inviter quelqu'un sur un chiffre fantaisiste.
+Savoir sur quels clients le montant prédit est fiable et sur lesquels il se trompe, pour ne pas inviter quelqu'un sur un chiffre fantaisiste.
 
-**La méthode.** On regarde les erreurs de la régression (montant réel moins montant prédit) sur les 210 clients du test, d'abord sur un graphique, puis profil par profil : canal, touriste, carte, ancienneté, nombre d'achats, niveau du montant prédit et clients atypiques. Pour chaque profil, on compare l'erreur à celle du modèle "moyenne" sur les mêmes clients, et on la rapporte à ce qu'ils dépensent vraiment.
+On regarde les erreurs de la régression (montant réel moins montant prédit) sur les 210 clients du test, d'abord sur un graphique, puis profil par profil : canal, touriste, carte, ancienneté, nombre d'achats, niveau du montant prédit et clients atypiques. Pour chaque profil, on compare l'erreur à celle du modèle "moyenne" sur les mêmes clients, et on la rapporte à ce qu'ils dépensent vraiment.
 
 ![Résidus de la régression sur le test](q4_residus.png)
 
@@ -128,13 +128,13 @@ Pourquoi 25 % : dans le bas du fichier, on passe d'un quart de clients au suivan
 
 ## Q7 : Combien de types de clients ?
 
-La question revient à se demander si les 3 niveaux de carte (aucune, argent, or) correspondent à de vrais types de clients. Il n'y a rien à prédire ici, donc j'ai utilisé le k-means pour regrouper les clients qui se ressemblent.
+La question revient à se demander si les 3 niveaux de carte (aucune, argent, or) correspondent à de vrais types de clients. Il n'y a rien à prédire ici, donc nous avons utilisé le k-means pour regrouper les clients qui se ressemblent.
 
-Pour former les groupes, j'ai pris le panier moyen, le nombre d'achats sur 12 mois, l'ancienneté, les retours et les demandes SAV. J'ai laissé de côté la carte, puisque c'est elle qu'on veut juger, le montant cumulé, qui répète achats × panier (voir Q2), et les deux cibles, qui servent seulement à décrire les groupes après coup. Les colonnes sont standardisées avant le k-means, sinon le panier, qui se compte en milliers d'euros, aurait pesé beaucoup plus que les retours.
+Pour former les groupes, nous avons pris le panier moyen, le nombre d'achats sur 12 mois, l'ancienneté, les retours et les demandes SAV. Nous avons laissé de côté la carte, puisque c'est elle que nous voulons juger, le montant cumulé, qui répète achats × panier (voir Q2), et les deux cibles, qui servent seulement à décrire les groupes après coup. Les colonnes sont standardisées avant le k-means, sinon le panier, qui se compte en milliers d'euros, aurait pesé beaucoup plus que les retours.
 
-Pour choisir le nombre de groupes, j'ai regardé la méthode du coude (k de 1 à 7) et la silhouette (k de 2 à 6) : voir `q7_choix_k.png`. La silhouette est la meilleure pour k = 2 (0,46), mais ces deux groupes séparent seulement 99 gros clients du reste, ce qui ne suffit pas pour décider de plusieurs traitements. De k = 3 à k = 6, la silhouette reste autour de 0,30 et le coude se plie vers 3-4, donc les deux méthodes ne tranchent pas. J'ai choisi k = 5 parce que c'est à partir de là que les gros clients se séparent en deux profils qui ne se traitent pas de la même façon. Je n'ai pas pris 3 juste parce qu'il y a 3 cartes.
+Pour choisir le nombre de groupes, nous avons regardé la méthode du coude (k de 1 à 7) et la silhouette (k de 2 à 6) : voir `q7_choix_k.png`. La silhouette est la meilleure pour k = 2 (0,46), mais ces deux groupes séparent seulement 99 gros clients du reste, ce qui ne suffit pas pour décider de plusieurs traitements. De k = 3 à k = 6, la silhouette reste autour de 0,30 et le coude se plie vers 3-4, donc les deux méthodes ne tranchent pas. Nous avons choisi k = 5 parce que c'est à partir de là que les gros clients se séparent en deux profils qui ne se traitent pas de la même façon. Nous n'avons pas pris 3 juste parce qu'il y a 3 cartes.
 
-J'ai aussi refait les groupes sans les 152 clients atypiques repérés avec un filtre large pour tester l'effet de leur présence sur la segmentation. Les deux groupes de gros clients disparaissent presque entièrement (91 de leurs 97 clients sont concernés) et la silhouette baisse à 0,20. Je garde donc tous les clients pour la segmentation : les retirer reviendrait à exclure une part importante du chiffre d'affaires. Ce filtre large est différent des règles plus ciblées utilisées en Q9, qui identifient 56 clients à vérifier commercialement.
+Nous avons aussi refait les groupes sans les 152 clients atypiques repérés avec un filtre large pour tester l'effet de leur présence sur la segmentation. Les deux groupes de gros clients disparaissent presque entièrement (91 de leurs 97 clients sont concernés) et la silhouette baisse à 0,20. Nous gardons donc tous les clients pour la segmentation : les retirer reviendrait à exclure une part importante du chiffre d'affaires. Ce filtre large est différent des règles plus ciblées utilisées en Q9, qui identifient 56 clients à vérifier commercialement.
 
 Les 5 groupes (sur 700 clients) :
 
@@ -152,9 +152,9 @@ Recommandation : refaire les niveaux du programme de fidélité à partir de ces
 
 ## Q8 : Quel traitement pour chaque groupe ?
 
-Pour chaque groupe, j'ai calculé le chiffre d'affaires des 12 derniers mois (somme du montant de chaque client), sa part du total et le taux de clients qui ne reviennent pas. J'ai ensuite extrapolé à toute la clientèle en multipliant par 6 400 / 700. Ça suppose que les 700 clients du fichier sont représentatifs des 6 400, ce qu'on ne peut pas vérifier : les montants extrapolés sont des ordres de grandeur.
+Pour chaque groupe, nous avons calculé le chiffre d'affaires des 12 derniers mois (somme du montant de chaque client), sa part du total et le taux de clients qui ne reviennent pas. Nous avons ensuite extrapolé à toute la clientèle en multipliant par 6 400 / 700. Ça suppose que les 700 clients du fichier sont représentatifs des 6 400, ce qu'on ne peut pas vérifier : les montants extrapolés sont des ordres de grandeur.
 
-J'ai jugé la valeur d'un groupe sur le chiffre d'affaires médian de ses clients, et pas sur le montant cumulé client par client, puisque Q2 montre qu'il classe mal les clients pris un par un. Un groupe est de forte valeur si sa médiane dépasse le quart supérieur du fichier (9 277 €), de valeur moyenne si elle dépasse la médiane du fichier (5 309 €), et de faible valeur sinon. Pour les départs, j'ai mis la limite à 40 % : chez des clients qui rapportent autour de 50 000 € par an, en perdre presque un sur deux coûte trop cher pour ne rien faire.
+Nous avons jugé la valeur d'un groupe sur le chiffre d'affaires médian de ses clients, et pas sur le montant cumulé client par client, puisque Q2 montre qu'il classe mal les clients pris un par un. Un groupe est de forte valeur si sa médiane dépasse le quart supérieur du fichier (9 277 €), de valeur moyenne si elle dépasse la médiane du fichier (5 309 €), et de faible valeur sinon. Pour les départs, nous avons mis la limite à 40 % : chez des clients qui rapportent autour de 50 000 € par an, en perdre presque un sur deux coûte trop cher pour ne rien faire.
 
 | Groupe | CA sur 12 mois | Part du CA | CA extrapolé (6 400 clients) | Traitement |
 |---|---|---|---|---|
@@ -174,7 +174,7 @@ Les anciens réguliers ont une valeur moyenne : une invitation à la collection 
 
 L'objectif est de repérer les clients dont le comportement d'achat mérite une vérification, sans considérer automatiquement qu'ils ont commis une fraude.
 
-J'ai retenu deux types de situations :
+Nous avons retenu deux types de situations :
 - Retours inhabituels : au moins 3 retours, ou plus de retours que d'achats sur les 12 derniers mois.
 - Volumes d'achat très élevés : montant cumulé supérieur ou égal au 95e percentile (63 505,75 €), associé à un panier moyen ou à un nombre d'achats également très élevé. Les seuils du 95e percentile sont de 7 414,05 € pour le panier moyen et de 10 achats.
 Ces règles permettent d'identifier :
