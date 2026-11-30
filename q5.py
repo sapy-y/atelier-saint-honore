@@ -169,7 +169,7 @@ colonnes_bool = df.select_dtypes(include="bool").columns
 df[colonnes_bool] = df[colonnes_bool].astype(int)
 
 # Colonnes de preparation.py calculées avec le futur achat : fuite d'information.
-a_exclure += ["rapport_achats_pro", "recule"]
+a_exclure += ["rapport_achats_pro", "rapport_prochain", "recule"]
 # Informations propres à la boutique, ajoutées par la fusion de preparation.py.
 if not UTILISER_BOUTIQUE:
     infos = pd.read_csv("SaintHonore_boutiques.csv").columns.tolist() + ["pays_boutique"]
